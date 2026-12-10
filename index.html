@@ -1,0 +1,7 @@
+<!doctype html><meta charset="utf-8"><script type="importmap">{"imports":{"three":"./three.module.js","three/addons/":"./addons/"}}</script>
+<body><script type="module">
+import { makeShort } from "./lib/shorts.js";
+import story from "./story.js";
+await makeShort(story);
+if (!navigator.webdriver) { const t0 = performance.now(); const l = () => { renderAt(((performance.now() - t0) / 1000) % DURATION); requestAnimationFrame(l); }; l(); }
+</script></body>

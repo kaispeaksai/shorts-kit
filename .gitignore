@@ -1,0 +1,10 @@
+node_modules/
+models/
+.venv/
+__pycache__/
+vo.*
+mix.*
+!mix.py
+silent.mp4
+short.mp4
+stills/

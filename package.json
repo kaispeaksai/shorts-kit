@@ -1,0 +1,11 @@
+{
+  "name": "shorts-kit",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "setup": "npm install && npx playwright install --only-shell chromium && python -m pip install -r requirements.txt && python get_voice.py",
+    "check": "node render.mjs check",
+    "make": "node make.mjs"
+  },
+  "dependencies": { "playwright": "^1.66.0" }
+}
